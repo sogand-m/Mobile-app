@@ -1,0 +1,79 @@
+{
+  "project_info": {
+    "project_number": "835391026922",
+    "project_id": "travelapp-7f3f5",
+    "storage_bucket": "travelapp-7f3f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835391026922:android:beb07c9d52785ac54f8993",
+        "android_client_info": {
+          "package_name": "com.example.travelapp3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "835391026922-3d6aflf8hghsc665e6tpbbh3f5a7s6kj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapp3",
+            "certificate_hash": "9d0e0de18ee4d6839cd683acc98ccb1e3eaf0e43"
+          }
+        },
+        {
+          "client_id": "835391026922-c19jmuu8pckhmibscovb7s4v4s88v252.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapp3",
+            "certificate_hash": "d640cfa9caafc0cd3a86fd604d7eb46eab17662a"
+          }
+        },
+        {
+          "client_id": "835391026922-c3a92kdnml34sfa2ohdr3cbcmi864fj4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapp3",
+            "certificate_hash": "71047c0602fa784376f7811e281461ebd00c17a7"
+          }
+        },
+        {
+          "client_id": "835391026922-qsjrjkajevp8ogvare9a51let9t1kpga.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapp3",
+            "certificate_hash": "59467137bf8bbccb517a20afed278aacc6378d1c"
+          }
+        },
+        {
+          "client_id": "835391026922-v8fjb2p08759ftstmne9fl189upo5g6o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelapp3",
+            "certificate_hash": "d6c5472aede0943d1da393d582dab0867af9639b"
+          }
+        },
+        {
+          "client_id": "835391026922-97d36ibskv3upupcubl1v2bls5fekhs1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDElvsqGmdtcSVpWwN3THWqdcg9yHINPYw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "835391026922-97d36ibskv3upupcubl1v2bls5fekhs1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
